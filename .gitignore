@@ -1,0 +1,16 @@
+# Build output (includes the unpacked Tomcat and verify.sh logs)
+target/
+
+# Saved output of verify.sh
+result.txt
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.factorypath
+
+# macOS
+.DS_Store
